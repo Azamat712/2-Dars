@@ -1,0 +1,22 @@
+body{
+    background-color: brown;
+}
+
+.text{
+    background-color: aqua;
+    color: white;
+    text-align: center;
+}
+
+.big{
+    height: 900px;
+    background-color: bisque;
+}
+
+.bir{
+    height: 250px;
+    width: 300px;
+    background-color: white;
+    border-radius: 5%;
+    text-align: center;
+}
